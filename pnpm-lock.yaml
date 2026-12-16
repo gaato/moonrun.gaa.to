@@ -195,8 +195,8 @@ importers:
         specifier: ^0.8.3
         version: 0.8.4
       moonrun-js:
-        specifier: ^0.1.5
-        version: 0.1.5
+        specifier: ^0.2.0
+        version: 0.2.0
     devDependencies:
       '@sveltejs/adapter-static':
         specifier: ^4.0.0
@@ -1394,8 +1394,8 @@ packages:
       kerberos:
         optional: true
 
-  moonrun-js@0.1.5:
-    resolution: {integrity: sha512-eKzt02tejgExNnBmWpNzDuLmx6VKZps0zkJLyJ+XHvk1Cf56AamPIcKlZna0cDRmBO00aNEMa8D1C5XAXoBz8w==}
+  moonrun-js@0.2.0:
+    resolution: {integrity: sha512-nOQ+dSNw/M8yJ0n1fOFQFod958qn1RB7WPzFNCD5Gq2KRLh0QIEgWtYpAotkB3M9uYmFnaFpvfQeYYbg2bk7mg==}
     engines: {node: '>=24'}
     hasBin: true
 
@@ -2742,7 +2742,7 @@ snapshots:
       - bufferutil
       - utf-8-validate
 
-  moonrun-js@0.1.5:
+  moonrun-js@0.2.0:
     dependencies:
       '@noble/ciphers': 2.4.0
 

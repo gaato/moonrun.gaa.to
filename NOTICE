@@ -22,7 +22,7 @@ Bundled third-party software includes:
 - @noble/ciphers: MIT
 - SQLite (through moonrun-js): public domain
 - Rust dependencies of moonrun-js wasm components: Apache-2.0, MIT, ISC,
-  BSD-3-Clause, BSL-1.0 and Unicode-DFS-2016; see the complete software notices.
+  BSD-3-Clause, BSL-1.0, Unicode-DFS-2016 and Zlib; see the complete software notices.
 
 Full license texts, copyright statements, moonrun-js's upstream NOTICE and the
 wasm dependency inventory are in static/THIRD_PARTY_NOTICES.txt, distributed at

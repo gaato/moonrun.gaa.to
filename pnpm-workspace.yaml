@@ -3,4 +3,4 @@ allowBuilds:
   workerd: true
 minimumReleaseAgeExclude:
   # This exact first-party release passed runner CI and has npm provenance.
-  - moonrun-js@0.1.5
+  - moonrun-js@0.2.0
