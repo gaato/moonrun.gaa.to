@@ -302,9 +302,9 @@
 <p class="mb-3 max-w-3xl leading-relaxed">
 	<a class="link" href="https://github.com/gaato/moonrun-js">moonrun-js</a>
 	runs MoonBit wasm in your browser. The shell is cli/sh with the cli/* commands from
-	<a class="link" href="https://github.com/moonbit-community/cmd"
-		>moonbit-community/cmd</a
-	>; <code>moonx</code> runs other mooncakes packages, e.g.
+	<a class="link" href="https://github.com/moonbit-community/cmd">
+		moonbit-community/cmd
+	</a>; <code>moonx</code> runs other mooncakes packages, e.g.
 	<code>moonx Yoorkin/cowsay hello</code>.
 </p>
 <p class="mb-4 text-sm">
@@ -346,9 +346,9 @@
 		spellcheck="false"
 	/>
 	<button class="btn" type="submit" disabled={!active}>Send</button>
-	<button class="btn" type="button" onclick={() => void copyLink()}
-		>Copy link</button
-	>
+	<button class="btn" type="button" onclick={() => void copyLink()}>
+		Copy link
+	</button>
 </form>
 <div class="my-3 flex flex-wrap items-center gap-2">
 	<input
@@ -361,26 +361,32 @@
 			filePicker.value = '';
 		}}
 	/>
-	<button type="button" class="btn" onclick={() => filePicker.click()}
-		>Add files</button
-	>
+	<button type="button" class="btn" onclick={() => filePicker.click()}>
+		Add files
+	</button>
 	<button
 		type="button"
 		class="btn"
 		disabled={!active || downloading}
-		onclick={() => void downloadWork()}>Download /work</button
+		onclick={() => void downloadWork()}
 	>
+		Download /work
+	</button>
 	{#if canOpenFolder}<button
 			type="button"
 			class="btn"
-			onclick={() => void openFolder()}>Open folder</button
-		>{/if}
+			onclick={() => void openFolder()}
+		>
+			Open folder
+		</button>{/if}
 	<button
 		type="button"
 		class="btn"
 		disabled={loading}
-		onclick={() => void start()}>Restart shell</button
+		onclick={() => void start()}
 	>
+		Restart shell
+	</button>
 	{#if copied}<span role="status" class="text-sm break-all">{copied}</span>{/if}
 </div>
 <p role="status" class="my-3 text-sm">{status}</p>

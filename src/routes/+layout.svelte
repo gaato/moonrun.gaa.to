@@ -9,9 +9,9 @@
 		<p>
 			Unofficial; not affiliated with the MoonBit team. Programs and modules
 			come from <a class="link" href="https://mooncakes.io">mooncakes.io</a>.
-			<a class="link" href="/THIRD_PARTY_NOTICES.txt" data-sveltekit-reload
-				>Third-party software notices</a
-			>
+			<a class="link" href="/THIRD_PARTY_NOTICES.txt" data-sveltekit-reload>
+				Third-party software notices
+			</a>
 		</p>
 	</footer>
 </div>

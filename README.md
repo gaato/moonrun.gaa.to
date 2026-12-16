@@ -4,7 +4,7 @@
 
 ## Local development
 
-Requires Node 24 and pnpm 12.3.4 (both through mise).
+Requires Node 24 and the pnpm version pinned in `mise.toml` and `package.json`.
 
 ```fish
 mise install
